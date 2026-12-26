@@ -1,6 +1,3 @@
-Here is a complete `README.md` for the template. It reflects the `workflow_dispatch` inputs and the `contents: write` permission used by the workflow. [docs.github](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)
-
-````markdown
 # Kotlin Android Scaffold Template
 
 A GitHub Actions template that generates a minimal Kotlin Android app, commits the generated files to your repository, and builds a debug APK.
@@ -234,4 +231,3 @@ app/build/outputs/apk/debug/app-debug.apk
 - The generated app uses a plain `Activity` and a `TextView`.
 - Re-running the workflow updates the generated project files.
 - The workflow does not create a signed release APK.
-````
